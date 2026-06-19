@@ -64,13 +64,13 @@ export const ProductCard = ({ product }) => {
         {/* Price layout */}
         <div className="price-block">
           <span className="price-discounted">
-            <span className="price-symbol">$</span>
+            <span className="price-symbol">₹</span>
             {discountPrice ? discountPrice.toFixed(2) : price.toFixed(2)}
           </span>
           
           {discountPrice && (
             <>
-              <span className="price-original">${price.toFixed(2)}</span>
+              <span className="price-original">₹{price.toFixed(2)}</span>
               <span className="price-savings">Save {savingsPercent}%</span>
             </>
           )}
@@ -80,7 +80,7 @@ export const ProductCard = ({ product }) => {
         <button 
           className="card-btn" 
           onClick={() => addToCart(product)}
-          aria-label={`Add ${title} to Cart`}
+          aria-label={`Add ₹{title} to Cart`}
         >
           <ShoppingCart size={16} />
           Add to Cart
